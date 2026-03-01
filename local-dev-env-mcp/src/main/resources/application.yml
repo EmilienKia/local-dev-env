@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: local-dev-env-mcp
+  ai:
+    mcp:
+      server:
+        name: local-dev-env-mcp
+        version: 1.0-SNAPSHOT
+        # STDIO transport: the process communicates via stdin/stdout
+        # No HTTP port is opened.
+        transport: STDIO
+
+# Disable the web server (STDIO MCP does not need one)
+main:
+  web-application-type: none
+
